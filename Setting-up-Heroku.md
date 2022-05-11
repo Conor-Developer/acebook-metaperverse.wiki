@@ -23,8 +23,8 @@ You should see something like this appear as a response, in addition to your Git
 
 **5. Push your branch to the new heroku remote**
 
-git push heroku main
+`git push heroku main`
 
 **6. You should see the progress of your deployment being displayed in the terminal**
 
-Once this has been done, the [acebook-metaperverse](https://acebook-metaperverse.herokuapp.com/) Heroku site was up and running. However, the site was frequently crashing, likely due to the database not being accessible in Heroku. The steps on how to do this are in the Wiki page "Making the database accessible on Heroku".
+Once this has been done, the [acebook-metaperverse](https://acebook-metaperverse.herokuapp.com/) Heroku site was up and running. However, the site was frequently crashing. This was likely due to the database not being accessible in Heroku. The Wiki page "Making the database accessible on Heroku" outlines the process of migrating the database so it can be accessed on Heroku.
