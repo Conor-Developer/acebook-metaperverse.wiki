@@ -26,11 +26,10 @@ On the command line run (this will need to be edited base in your file path):
 
 `mongoimport --uri mongodb+srv://rupertpople:rupert56@cluster0.a9zs1.mongodb.net/acebook-test --collection Facebook-test --type json --file /Users/rupertpople/week8/acebook-metaperverse/dump/acebook_test/users.metadata.json`
 
-and
-
 `mongoimport --uri mongodb+srv://rupertpople:rupert56@cluster0.a9zs1.mongodb.net/acebook-test --collection Facebook-test --type json --file /Users/rupertpople/week8/acebook-metaperverse/dump/acebook_test/posts.metadata.json`
 
 This pushes the tables to the database on the MongoDB Atlas server.
 
 **4. Pointing the database towards Heroku**
+
 In Heroku, go to the settings page tab on the acebook-metaperverse dashboard. Click Reveal Config Vars and create a key called MONGODB_URL with the value: mongodb+srv://rupertpople:rupert56@cluster0.a9zs1.mongodb.net/acebook-test?retryWrites=true&w=majority.
