@@ -10,7 +10,7 @@ To create a MongoDB cluster (server) in Atlas, follow these steps.
 4. Choose your cloud provider and region.
 5. Click on “Create cluster.”
 
-**2. Export the MongoDB database **
+**2. Export the MongoDB database**
 
 In the command line of your project repo you must use the following code to export the MongoDB collections (tables) user and posts:
 
