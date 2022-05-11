@@ -1,5 +1,5 @@
 ## Setting up Heroku ##
-To set up Heroku, I first created an account and then set up the app called [acebook-metaperverse](https://acebook-metaperverse.herokuapp.com/). At the time of building acebook-metaperverse the integration of Github and Heroku has been disabled. A workaround to push the acebook-metaperverse to the Heroku server is possible through the following steps using the Heroku Command Line interface:
+I first created an account with Heroku and then set up the app called [acebook-metaperverse](https://acebook-metaperverse.herokuapp.com/). At the time of building acebook-metaperverse the integration of Github and Heroku has been disabled. A workaround to push the acebook-metaperverse to the Heroku server is possible through the following steps using the Heroku Command Line interface:
 **1. Install the Heroku CLI if not yet installed**
 Further information about installation and setup can be found [here](https://devcenter.heroku.com/articles/heroku-cli).
 
