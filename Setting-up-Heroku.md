@@ -11,7 +11,7 @@ You will be prompted with your default browser window for completing the login a
 **3. You need to add a new remote for your git repo with Heroku CLI.**
 Run `heroku git:remote -a acebook-metaperverse`
 
-4. git remote -v to check if the remote has been set successfully
+**4. git remote -v to check if the remote has been set successfully**
 You should see something like this appear as a response, in addition to your Github repos:
 
 `heroku  https://git.heroku.com/acebook-metaperverse.git (fetch)`
@@ -22,4 +22,4 @@ git push heroku main
 
 **6. You should see the progress of your deployment being displayed in the terminal**
 
-Once this has been done, the [acebook-metaperverse](https://acebook-metaperverse.herokuapp.com/) was working. However, the site was frequently crashing, likely due to the database not being accessible in Heroku. This is addresses in the next Wiki section.
+Once this has been done, the [acebook-metaperverse](https://acebook-metaperverse.herokuapp.com/) Heroku site was up and running. However, the site was frequently crashing, likely due to the database not being accessible in Heroku. The steps on how to do this are in the Wiki page "Making the database accessible on Heroku".
