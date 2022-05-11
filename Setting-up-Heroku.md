@@ -19,6 +19,7 @@ Run `heroku git:remote -a acebook-metaperverse`
 You should see something like this appear as a response, in addition to your Github repos:
 
 `heroku  https://git.heroku.com/acebook-metaperverse.git (fetch)`
+
 `heroku  https://git.heroku.com/acebook-metaperverse.git (push)`
 
 **5. Push your branch to the new heroku remote**
