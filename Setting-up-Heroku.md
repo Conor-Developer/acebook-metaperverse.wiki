@@ -1,0 +1,24 @@
+## Setting up Heroku ##
+To set up Heroku I first created an account and then set up the app called [acebook-metaperverse](https://acebook-metaperverse.herokuapp.com/). At the time of building acebook-metaperverse the integration of Github and Heroku has been disabled. A workaround to push the acebook-metaperverse to the Heroku server is possible through the following steps using the Heroku Command Line interface:
+**1. Install the Heroku CLI if not yet installed**
+Further information about installation and setup can be found [here](https://devcenter.heroku.com/articles/heroku-cli).
+
+**2. Perform login with the heroku login command**
+In the command line run `heroku login`
+You will be prompted with your default browser window for completing the login at the Heroku portal.
+
+**3. You need to add a new remote for your git repo with Heroku CLI.**
+Run `heroku git:remote -a acebook-metaperverse`
+
+4. git remote -v to check if the remote has been set successfully
+You should see something like this appear as a response, in addition to your Github repos:
+
+`heroku  https://git.heroku.com/acebook-metaperverse.git (fetch)`
+`heroku  https://git.heroku.com/acebook-metaperverse.git (push)`
+
+**5. Push your branch to the new heroku remote**
+git push heroku main
+
+**6. You should see the progress of your deployment being displayed in the terminal**
+
+Once this has been done, the [acebook-metaperverse](https://acebook-metaperverse.herokuapp.com/) was working. However, the site was frequently crashing, likely due to the database not being accessible in Heroku. This is addresses in the next Wiki section.
