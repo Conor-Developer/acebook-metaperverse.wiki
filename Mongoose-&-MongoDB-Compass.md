@@ -2,7 +2,7 @@ This wiki page is here to give a brief idea of MongoDB Compass, Mongoose & how w
 
 ## MongoDB Compass ##
 
-To view our changes we used MongoDB Compass since tablePlus was not built for viewing Mongo (currently in beta), this can can be downloaded [here](https://www.mongodb.com/try/download/compass). Once downloaded & opened, it prompts you to create a new connection with a **URI** (Uniform Resource Identifier), ours being the following:
+To view our local changes we used MongoDB Compass since tablePlus was not built for viewing Mongo (currently in beta), this can can be downloaded [here](https://www.mongodb.com/try/download/compass). Once downloaded & opened, it prompts you to create a new connection with a **URI** (Uniform Resource Identifier), ours being the following:
 
 `mongodb://127.0.0.1/acebook_test`
 
