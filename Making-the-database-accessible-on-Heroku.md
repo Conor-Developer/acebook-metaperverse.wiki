@@ -35,3 +35,5 @@ This pushes the tables to the database on the MongoDB Atlas server.
 In Heroku, go to the settings page tab on the acebook-metaperverse dashboard. Click Reveal Config Vars and create a key called MONGODB_URL with the value: `mongodb+srv://<username>:<password>@cluster0.a9zs1.mongodb.net/acebook-test?retryWrites=true&w=majority.`
 
 Then your database should be set up on the cloud!
+
+Edit: As our databases were initially empty, it may not have been necessary to export and import the database. If the local database had data that you wanted available on Heroku, then it would be needed.
