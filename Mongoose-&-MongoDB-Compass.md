@@ -13,7 +13,7 @@ Navigate using the left column of the app to view different collections (equival
 
 Mongoose is an **ODM** (Object Data Modeling) library for MongoDB and Node. js.
 
-It is used to translate between objects in code and the representation of those objects in MongoDB. Mongoose makes editing a document-oriented database easy, directly through your software files.bIf we wanted to set this up from scratch, [this guide](https://mongoosejs.com/docs/index.html) covers the basics.
+It is used to translate between objects in code and the representation of those objects in MongoDB. Mongoose makes editing a document-oriented database easy, directly through your software files. If we wanted to set this up from scratch, [this guide](https://mongoosejs.com/docs/index.html) covers the basics.
 
 ### Schemas ###
 
